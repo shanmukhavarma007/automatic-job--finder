@@ -1,4 +1,4 @@
-This workflow automates the process of discovering and tracking remote job opportunities, specifically targeting junior-level, full-time roles.
+This workflow is made using n8n and it automates the process of discovering and tracking remote job opportunities, specifically targeting junior-level, full-time roles.
 
 **How It Works**:
 
