@@ -33,3 +33,7 @@ By using this workflow, users can:
 - Save time on manual job searching
 - Receive timely updates on relevant opportunities
 - Maintain an organized record of job applications
+
+
+Workflow : <img width="1518" height="449" alt="image" src="https://github.com/user-attachments/assets/8d533c12-a384-4728-ace9-2c2d69401061" />
+
